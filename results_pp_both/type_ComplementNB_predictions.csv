@@ -1,0 +1,622 @@
+text,true,pred
+system shall refresh display 60 second,Performance,Performance
+application shall match color schema set forth department homeland security,Look and Feel,Security
+project datum readable 10x10 projection screen 90 viewer able read event activity datum view distance 30,Usability,Functional
+product shall available normal business hour long user access client pc system available 99 time month operation,Availability,Availability
+project datum understandable 10x10 projection screen 90 viewer able determine events activities occur current time view distance 100,Usability,Functional
+product shall ensure access authorized user product able distinguish authorized unauthorized user access attempt,Security,Security
+product shall intuitive self explanatory 90 new user shall able start display event activities 90 minute product,Usability,Usability
+product shall respond fast date datum display,Performance,Functional
+system shall mdi form allow viewing graph data table,Functional,Functional
+system shall display event vertical table time,Functional,Functional
+system shall display event graph time,Functional,Functional
+system shall display event activities,Functional,Functional
+display shall region leave 2/3 display graphical right 1/3 display data table,Functional,Functional
+datum display node graph row table msel summary datum,Functional,Functional
+table display shall split 2 region sequential temporal,Functional,Functional
+1/4 table hold event occur sequentially,Functional,Functional
+3/4 table hold event occur accord relevance current time,Functional,Functional
+system shall color code event accord variance current time,Functional,Functional
+system shall display datum sync matrix 1.0 exercise management tool 1.0 application,Functional,Functional
+system shall link event sync matrix 1.0 exercise managment tool 1.0 application modification,Functional,Functional
+system shall allow modification display,Functional,Functional
+system shall offer display event exercise,Functional,Functional
+system shall filter datum venue key event,Functional,Functional
+system shall allow user define time segment,Functional,Functional
+system shall display local exercise time separate clock,Functional,Functional
+system shall offer ability pause resume refresh datum,Functional,Functional
+system shall provide chart activity event actual versus assume time,Functional,Functional
+system shall provide history report change activity event datum,Functional,Functional
+look feel system shall conform user interface standard smart device,Look and Feel,Look and Feel
+user interface shall standard menus button navigation,Look and Feel,Look and Feel
+system shall professional appearance,Look and Feel,Look and Feel
+product shall consistent color scheme font,Look and Feel,Look and Feel
+system shall realtor training,Usability,Usability
+system shall intuitive self explanatory,Usability,Usability
+product shall easy realtor learn,Usability,Usability
+product shall use symbol word naturally understandable realtor community,Usability,Usability
+product shall produce search result acceptable time,Performance,Functional
+search result shall return later 30 second user enter search criterion,Performance,Performance
+product shall generate cma report acceptable time,Performance,Performance
+cma report shall return later 60 second user enter cma report criterion,Performance,Performance
+product shall synchronize contact appointment acceptable time,Performance,Performance
+product shall synchronize office system hour,Performance,Performance
+product shall available use 24 hour day 365 day year,Availability,Availability
+1000 access system system available 999 time,Availability,Availability
+product shall operate offline mode internet connection unavailable,Fault Tolerance,Operational
+product shall allow user view previously download search result cma report appointment,Fault Tolerance,Functional
+product shall retain user preference event failure,Fault Tolerance,Usability
+100 save user preference shall restore system come online,Fault Tolerance,Fault Tolerance
+product shall able support multiple remote user,Scalability,Functional
+product shall able support 1000 simultaneous user,Scalability,Scalability
+product shall capable handle exist 1000 user number expect grow 5 time year,Scalability,Scalability
+product shall instal untrained realtor recourse separately print instruction,Usability,Usability
+90 untrained realtor shall able install product device print instruction,Usability,Usability
+register realtor shall able access system,Security,Functional
+user system shall authenticate authorize,Security,Security
+product shall prevent datum incorrect datum introduce,Security,Security
+system shall allow real estate agent query mls information,Functional,Functional
+user shall able drive direction select property,Functional,Functional
+user shall able download appointment contact information client,Functional,Functional
+system shall display clear property image search result,Functional,Functional
+system shall update create new property listing mls,Functional,Functional
+realtor shall able generate cma report base property criterion,Functional,Performance
+system shall able seller buyer schedule appointment,Functional,Functional
+realtor shall notify new client appointment automatic synchronization office system,Functional,Functional
+realtor shall able retrieve map show property location specified area,Functional,Functional
+system shall notify realtor seller buyer respond appointment request,Functional,Functional
+product shall allow user save property search result,Functional,Functional
+system shall easy use program administrators nursing staff members,Usability,Functional
+user shall able use system day training,Usability,Usability
+system shall help user avoid make mistake scheduling class clinical nursing student,Usability,Functional
+number mistake note student shall decrease 50 year,Usability,Scalability
+system shall intuitive program administrators nursing staff members,Usability,Functional
+2 3 program administrators nursing staff members shall successfully able use system manage scheduling class clinical,Usability,Functional
+system shall use symbol word naturally understandable user community,Usability,Usability
+verbiage system shall consistent standard english terminology national nursing community,Usability,Usability
+staff member shall able complete set task timely manner,Performance,Functional
+response time general student management task shall long 5 second response time schedule generation shall long 30 second,Performance,Performance
+system shall available use hour 8 6 pm,Availability,Availability
+system shall achieve 95 time,Availability,Availability
+system shall able handle user request usage business hour,Scalability,Scalability
+system shall cater 10 simultaneous user 9 5 pm,Scalability,Scalability
+system shall capable process 100 nursing student class 10 year,Scalability,Functional
+system shall expect manage nursing program curriculum class clinical scheduling minimum 5 year,Scalability,Functional
+system shall able operate business office environment typical nursing department depaul university,Operational,Operational
+system shall specification define computer program administrators nursing staff members,Operational,Functional
+system shall operate windows xp professional operating system,Operational,Operational
+system shall interface campusconnect central server,Operational,Operational
+system shall interface faculty central server,Operational,Operational
+system shall interface student master server,Operational,Operational
+able interface html browser,Operational,Operational
+authorize user shall access clinical site information,Security,Security
+program administrators nursing staff member people shall access clinical site detail,Security,Functional
+authorize user shall access student personal information,Security,Security
+dr susan poslusny dr julie donalek people shall access student personal information,Security,Security
+authorize user shall access portion system interface campusconnect,Security,Security
+fit criterion dr susan poslusny karen sysol people shall access final class section scheduling system interface campusconnect,Security,Security
+system shall basic data integrity check reduce possibility incorrect invalid datum introduce,Security,Security
+system shall protect private information accordance organization information policy,Security,Security
+system shall build secure possible malicious interference,Security,Security
+system shall use organization standard virus protection software help monitor threat,Security,Usability
+cohort shall associate program study offer department,Functional,Functional
+program administrators nursing staff members shall able add listing student cohort,Functional,Functional
+program administrators nursing staff members shall able add single student cohort,Functional,Functional
+student add cohort shall eligible cohort program study,Functional,Functional
+program administrators nursing staff members shall able specify preferred sequence class give cohort,Functional,Functional
+class sequence cohort program administrators nursing staff members shall able specify quarter class offer,Functional,Functional
+program administrators nursing staff members shall able add new class sequence class,Functional,Functional
+program administrators nursing staff members shall able add clinical class section sequence class,Functional,Functional
+program administrators nursing staff members shall able add new cohort system identify start month year,Functional,Functional
+program administrators nursing staff members shall able add new class nursing department system,Functional,Functional
+class shall non clinical class clinical class,Functional,Functional
+non clinical class shall specify course lecture room requirement instructor need,Functional,Functional
+clinical class shall specify course lecture room requirement clinical site need lecture instructor need clinical lab instructor need,Functional,Functional
+program administrators nursing staff members shall able create new program study,Functional,Functional
+program study shall consist program listing require class clinical non clinical complete,Functional,Functional
+program administrators nursing staff members shall ability specify class require program study,Functional,Functional
+system shall able display report need class give quarter cohort program program administrators nursing staff members planning purpose,Functional,Functional
+report need class shall include limit class offer number section need number lab need room type need,Functional,Functional
+class give cohort shall conflict regard time day offer,Functional,Functional
+program administrators nursing staff members shall able add new clinical site system,Functional,Functional
+clinical site information shall include limit site contact person contact information,Functional,Functional
+program administrators nursing staff members shall able add new clinical lab section exist clinical class system,Functional,Functional
+clinical lab section shall include clinical site class instructor day time lab,Functional,Functional
+program administrators nursing staff members shall able add student register clinical class clinical lab section class,Functional,Functional
+system shall allow program administrator nursing staff member remove student clinical lab section,Functional,Functional
+system shall allow program administrator nursing staff member student clinical lab section clinical lab section correspond clinical class,Functional,Functional
+program administrators nursing staff members shall able cancel clinical lab section student register clinical lab section,Functional,Functional
+program administrator nursing staff member shall able add new nursing student system,Functional,Functional
+staff member shall ability manage progress time student include modify sequence class timeline class,Functional,Functional
+system shall able display printable summary individual cohort include student enlist program study sequence class cohort progress program timeline completion,Functional,Functional
+system shall able display printable summary individual clinical site include information lab hold site give quarter clinical site general information lab hold location date time lab hold,Functional,Functional
+system shall able display printable summary individual clinical lab include limit class class number lab section list student enrol instructor day(s time location,Functional,Functional
+system shall able display printable summary individual nursing student include limit student student id admission date class credit gpa cohort student enrol,Functional,Functional
+system shall able display printable summary system log,Functional,Functional
+system shall contain contact information e mail phone number people relevant system include limit staff member student lecture instructor clinical lab instructor clinical site administrator,Functional,Functional
+system use stored e mail address primary mean communicate information affected party,Functional,Functional
+system notify affected party routine communication purpose include limit inform student upcoming offer class timeline schedule shall,Functional,Functional
+system notify affected party change occur affect clinical include limit clinical section capacity change clinical section cancellation,Functional,Functional
+system notify affected party change occur affect class include limit class cancellation class section detail change change class offering give quarter,Functional,Functional
+system notify affected party change occur affect cohort include limit change sequence cohort program study change give week schedule lab cancel week instructor illness,Functional,Functional
+system notify affected party change occur affect specific student include limit change student status time time move student different clinical section,Functional,Functional
+program administrators nursing staff members shall ability modify information relate cohort include cohort identifi program study prefer sequence class quarter cohort take specific class,Functional,Functional
+program administrators nursing staff members shall ability modify information relate program study nursing department include program study require class program study,Functional,Functional
+program administrators nursing staff members shall ability modify information relate clinical site include clinical site site contact person contact information address,Functional,Functional
+program administrators nursing staff members shall ability modify information relate clinical lab section include clinical site department section lab class instructor day time lab contact information,Functional,Functional
+program administrators nursing staff members shall ability modify information relate nursing student include student id student phone number e mail status time time program study,Functional,Functional
+disputes application shall comply corporate standard user interface creation internally externally application,Look and Feel,Look and Feel
+screen create disputes application comply corporate standard interface creation,Look and Feel,Look and Feel
+list dispute case display search perform color code easy identification dispute case base dispute case status,Usability,Functional
+100 cardmember merchant service representative shall use disputes application regularly 2 day training course,Usability,Usability
+100 cardmember service representative shall able successfully create dispute case encounter complete training course,Usability,Usability
+100 merchant service representative shall able successfully perform follow action dispute case encounter complete training course,Usability,Usability
+maximum wait time user navigate screen disputes application shall 5 second,Performance,Performance
+disputes application shall support 350 concurrent user degradation performance application,Performance,Operational
+disputes application shall available 24x7x365 exception following schedule maintenance window monday saturday 3:00am 4:00am est sunday 1:00amd 5:00am est,Operational,Availability
+disputes application shall interface statement database statement database provide transaction detail disputes system transaction detail obtain statement database,Operational,Operational
+disputes application shall interface cardmember information database cardmember information database provide detailed information regard cardmember cardmember detail information obtain cardmember information database,Operational,Operational
+disputes application shall interface merchant information database merchant information database provide detailed information regard merchant merchant detail information shall obtain merchant information database,Operational,Operational
+disputes application shall interface letters application allow disputes application request letter dispute initiation dispute follow process letter request send print letter utility application,Operational,Functional
+disputes application shall interface cardmember posting billing system allow disputes application request adjustment cardmember merchant account adjustment request send cardmember posting billing system,Operational,Operational
+disputes application shall ensure user appropriate access level allow initiate dispute request,Security,Security
+user update access able initiate dispute request,Security,Functional
+disputes application shall ensure authorized user allow logon application,Security,Security
+authorize user authenticate able logon disputes system,Security,Security
+disputes system shall generate user report detail new user add change exist user access level report review auditing purpose,Security,Functional
+addition new user modification user access shall record user report,Security,Functional
+user account revoke instantiate system administrator,Security,Security
+system administrator shall able reset revoke user logon account,Security,Security
+disputes application shall manipulate view business datum user direct access data file database,Security,Operational
+update datum file database initiate disputes system,Security,Functional
+disputes application conform legal requirement specify merchant operating regulations,Legal,Legal
+business rule specify disputes system shall compliance merchant operating regulations,Legal,Legal
+disputes application conform legal requirement specify regulation e regulation z govern credit card dispute processing,Legal,Legal
+business rule specify disputes system shall compliance guideline regulation e regulation z.,Legal,Legal
+disputes application maintain detailed history action user take dispute case ensure complete audit trail question arise later regard particular dispute case,Legal,Functional
+action modify exist dispute case record case history,Legal,Functional
+disputes system accessible internal external user,Functional,Functional
+disputes system prevent user access dispute case belong cardholder base,Functional,Functional
+disputes system facilitate direct datum entry dispute case user interface support real time response user,Functional,Functional
+disputes system provide different level access regard dispute case initiation follow action,Functional,Functional
+disputes system shall provide view access capability authorized user application,Functional,Functional
+disputes system shall provide update access capability authorized user application,Functional,Functional
+disputes system allow user select disputable transaction base age transaction user interface initiate dispute ticket retrieval request chargeback notification select transaction,Functional,Functional
+disputes system provide user ability initiate single dispute case multiple transaction belong single merchant,Functional,Functional
+disputes system provide user ability create initiate ticket retrieval request ticket retrieval creation process system prompt user enter require information create ticket retrieval request ticket retrieval request document send merchant inquire validity transaction,Functional,Functional
+disputes system allow user create unique type ticket retrieval request type ticket retrieval request 1 request original receipt 2 request copy receipt 3 request portfolio portfolio consist documentation provide proof purchase documentation receive car rental agency sale receipt,Functional,Functional
+disputes system prevent external user request original receipt request original receipt restrict internal user,Functional,Functional
+disputes system provide confirmation user creation ticket retrieval request contain follow information dispute case number type retrieval request copy original portfolio date merchant response,Functional,Functional
+disputes system shall allow user create initiate chargeback request system prompt user enter require information initiate chargeback request chargeback request result print chargeback notification send merchant indicate account charge proof provide dispute transaction valid,Functional,Functional
+disputes system provide confirmation user creation chargeback request confirmation contain follow information dispute case number type chargeback request pending immediate date merchant response,Functional,Functional
+disputes system shall prevent creation duplicate dispute request 100 time,Functional,Functional
+disputes system shall accurately provide list possible reason code give transaction list possible reason code derive base type transaction industry merchant belong accord business rule define disputes system,Functional,Functional
+disputes system provide ability view exist dispute case,Functional,Functional
+disputes system provide search functionality search method include ability search 1 dispute case number 2 merchant account number 3 cardmember account number 4 issuer number addition criterion search functionality allow user limit result search date range type dispute ticket retrieval request chargeback notification case status open closed dispute reason code,Functional,Functional
+list dispute case meet enter search criterion provide user list case differentiate type and/or status case color -coding line item list example open case yellow closed case gray,Functional,Functional
+disputes system shall provide user ability view history activity occur dispute case,Functional,Functional
+dispute system shall provide user ability follow dispute case follow action list available follow action give dispute case filter status case access level user,Functional,Functional
+disputes system shall record user date activity create modify dispute case system detailed history action take case include date user perform action maintain auditing purpose,Functional,Functional
+systematic non user initiate action occur case dispute age process case activity generate logon user initiate dispute case notify systematic action occur dispute case,Functional,Functional
+letter request format accord guideline specify print letter utility system,Functional,Operational
+dispute case close 6 month purge online dispute database,Functional,Functional
+product support internet explorer 5.5,Operational,Operational
+product support mozilla firefox 1.0,Operational,Operational
+product shall interface choice parts system provide feed recycled part datum,Operational,Functional
+product shall run exist hardware environment,Operational,Operational
+product shall adhere corporate architecture guideline,Operational,Availability
+product shall comply corporate user interface guidelines,Look and Feel,Look and Feel
+product shall comply corporate color scheme,Look and Feel,Look and Feel
+appearance product shall appear professional,Look and Feel,Look and Feel
+product shall easy use adjusters collision estimators 95 adjusters collision estimators shall find product easy use,Usability,Usability
+product shall increase productivity collision estimators 80 collision estimators shall agree productivity increase 1 month product,Usability,Usability
+user shall feel satisfied product 85 user satisfied product,Usability,Functional
+product shall easy learn adjusters collision estimators product shall learn day onsite training,Usability,Usability
+user shall easily locate instruction product user help find 90 system,Usability,Usability
+search recycled part shall long 15 second search result shall return 15 second,Performance,Performance
+search preferred repair facility shall long 8 second preferred repair facility return 8 second,Performance,Functional
+recycled part audit report shall return user 10 second audit report shall return 10 second,Performance,Functional
+preferred repair facility rating shall save 5 second save shall occur 5 second,Performance,Functional
+product shall adhere corporate online availability schedule application bring 98 schedule outage availability schedule,Availability,Operational
+product shall achieve 98 uptime product shall fail 2 available online time,Availability,Availability
+product shall able handle 1500 simultaneous user system shall perform 1500 user time,Scalability,Scalability
+average number recycle part record day shall 50 000,Scalability,Functional
+product shall able handle 10 000 concurrent user 2 year initial launch,Scalability,Scalability
+estimator product shall able operate repair facility dirty noisy condition,Operational,Functional
+product shall interface choiceparts system day approximately 1:00,Operational,Operational
+maintenance product fall establish corporate maintenance window,Operational,Maintainability
+product shall support corporate support center,Operational,Performance
+product installation upgrade shall handle middleware technology team established launch time frame,Operational,Scalability
+adjuster request recycled part audit report user adjuster role shall request recycled part audit,Security,Functional
+adjuster supervisor role update preferred repair facility rating user supervisor role access repair facility rating,Security,Functional
+collision estimator shall search recycled part user collision estimator role shall access search recycled part,Security,Functional
+valid datum shall enter system invalid datum shall enter system,Security,Functional
+insurance company shall able view insurance company claim datum,Security,Legal
+product shall free computer virus,Security,Security
+system shall prevent malicious attack include denial service,Security,Functional
+product comply sarbanes oxley,Legal,Look and Feel
+product shall comply estimatics law relate recycle part usage,Legal,Functional
+product shall comply insurance regulation claim processing,Legal,Legal
+user shall search preferred repair facility vehicle vehicle location radius mile,Functional,Functional
+vehicle datum shall include vehicle year model,Functional,Functional
+vehicle location shall include street address city state zipcode,Functional,Functional
+system shall resolve zipcode street address city state zipcode unknown,Functional,Functional
+search radius shall 1 30 mile,Functional,Functional
+system shall locate preferred repair facility high rating input criterion,Functional,Functional
+adjuster shall enter preferred repair facility estimate assignment,Functional,Functional
+adjuster shall able override preferred repair facitlity estimate assignment,Functional,Functional
+preferred repair facility shall return user,Functional,Functional
+system shall return list repair facility radius preferred repair facility determine,Functional,Functional
+estimator shall search available recycle part damage vehicle part information,Functional,Functional
+estimator shall search available recycle part list preferred part supplier,Functional,Functional
+system shall search available recycle part supply vehicle part supplier,Functional,Functional
+estimator shall search zipcode radius 30 mile part find preferred part supplier,Functional,Functional
+system shall retain available recycle part supplier return search,Functional,Functional
+available recycle part information supplier shall return user,Functional,Functional
+estimator shall apply select recycle part collision estimate,Functional,Functional
+estimator shall apply recycled part collision estimate available part return,Functional,Functional
+adjuster shall review collision estimate,Functional,Functional
+adjuster shall request recycle part audit collision estimate,Functional,Functional
+recycled part search result provide estimator shall retrieve system,Functional,Functional
+system shall generate audit report base available recycle part collision estimate,Functional,Functional
+audit report shall include total number recycle part estimate,Functional,Functional
+audit report shall include number available recycle part original search result,Functional,Functional
+audit report shall include percentage available recycle part estimate,Functional,Functional
+audit report shall include total score audit sum indivual line item,Functional,Functional
+audit report shall display user,Functional,Functional
+audit report shall available adjuster later point time,Functional,Functional
+user shall select view preferred repair facility rating,Functional,Functional
+current repair facility rating shall display user,Functional,Functional
+system display blank set rating rating define,Functional,Functional
+user shall enter new rating base audit report,Functional,Functional
+rating shall scale 1 10,Functional,Functional
+rating shall include category attempt use recycled part actual use recycled part,Functional,Functional
+user shall select save preferred repair facility rating,Functional,Functional
+preferred repair facility rating shall save system,Functional,Functional
+product work database management system dbms market dbms colocate product machine locate different machine computer network,Operational,Operational
+product function alongside server software operating system java runtime instal,Operational,Operational
+product require collaboration database management system dbms dbms locate machine product separate machine reside computer network,Operational,Operational
+product use web application server technology open source example include apache web server tomcat jboss application server,Operational,Operational
+database management system oracle db2 mysql hsql need integrate product,Operational,Operational
+product look feel shall able incorporate aspect customer organization logo brand identity,Look and Feel,Look and Feel
+product shall conservative professional appearance,Look and Feel,Look and Feel
+product shall user want use 80 user survey report regularly product 2 week post launch,Usability,Usability
+product shall easy use 90 user able successfully reserve conference room 5 minute product use,Usability,Usability
+product shall user feedback necessary 80 user survey report product accurately confirm action,Usability,Usability
+product shall allow user select choose language target market country,Usability,Functional
+product shall allow customization start page view preference,Usability,Functional
+employee able successfully use product minute informally navigate product 15 minute user shall able successfully setup meeting reserve conference room,Usability,Usability
+product shall use standard navigation menu familiar web user,Usability,Usability
+product shall allow intuitive searching available conference room,Usability,Functional
+product shall conform americans disabilities act,Usability,Look and Feel
+response shall fast avoid interrupt user flow thought 90 task shall complete 5 second 98 task shall complete 8 second,Performance,Performance
+aside server failure software product shall achieve 99.99 time,Availability,Availability
+product shall create exception log problem encounter product transmission company analysis resolution,Fault Tolerance,Usability
+product shall capable handle 1 000 concurrent request number increase 2 000 release 2 concurrency capacity able handle peak scheduling time early morning late afternoon hour,Scalability,Scalability
+product shall able process 10 000 transaction hour year launch number increase 20 000 release 2,Scalability,Scalability
+product shall expect operate 5 year customer installation,Scalability,Maintainability
+product shall office environment,Operational,Operational
+product able interface html browser product shall transmit datum user product problem product shall display html properly 80 html browser test minimum test 8 browser,Operational,Operational
+product able interface database management system product shall communicate successfully database management system 100 transaction,Operational,Operational
+product able interface email server product shall able send email,Operational,Operational
+product shall available distribution internet binary zip file,Operational,Operational
+product shall available distribution package cd,Operational,Availability
+product available licensing server server server license,Operational,Operational
+new user able add system 10 minute 90 new user able log system 10 minute,Usability,Usability
+product design design patterns code good practice 90 maintenance software developer able integrate new functionality product 2 work day,Maintainability,Maintainability
+product highly configurable use database management system end user 80 end user able integrate new database management system product change product software code,Maintainability,Operational
+maintenance release offer customer year release shall long 5 minute 80 customer base install,Maintainability,Performance
+register user access product support site internet 70 register user shall find solution problem 5 minute support site,Usability,Usability
+customer shall able easily integrate new building map product product lifecycle integration new map product shall possible little support product support staff,Maintainability,Functional
+product shall translate foreign language target market country language future release emerge target market shall 5 day configure product market language,Usability,Usability
+product expect integrate multiple database management system product operate oracle sql server db2 mysql hsql ms access,Operational,Operational
+product shall able instal operating environment 2 day,Operational,Operational
+product shall ensure company employee external user company approve user id product access 100 logon shall company employee external user company approve user id,Security,Security
+manager able perform search query reservation user 100 search query reservation user shall logon management logon,Security,Security
+product shall ensure database data correspond datum enter user conference room reservation system contain information enter user,Security,Security
+product shall prevent input malicious datum product and/or adjacent hardware software system datum shall remain 100 uncorrupted time malicious datum input product,Security,Fault Tolerance
+product and/or dependent database filesystem shall remain operational result input malicious datum product and/or dependent database filesystem shall crash 100 time malicious datum input product,Fault Tolerance,Security
+product shall ability receive automatic software update new threat emerge 100 customer able receive automatic software update transmit instal product,Security,Functional
+language product shall accommodate target market country 90 survey respondent target market country find language product acceptable,Scalability,Usability
+product shall able display calendar date time accord user locale 90 survey respondent target market country find date time format product correct,Usability,Usability
+product develop j2se j2ee programming language library,Operational,Usability
+product shall record meeting entry,Functional,Functional
+product notify employee meeting invitation,Functional,Functional
+product shall ability send meeting reminder employee,Functional,Functional
+product shall assign organizer contact information meeting create,Functional,Functional
+product record meeting acknowledgement,Functional,Functional
+product shall store new conference room,Functional,Functional
+product shall update exist conference room,Functional,Functional
+product able delete conference room,Functional,Functional
+product shall able store new room equipment,Functional,Functional
+product update exist room equipment,Functional,Functional
+product shall able delete room equipment,Functional,Functional
+product shall allow organizer invite employee meeting,Functional,Functional
+time conference room reserve conference room schedule shall update reflect time date reservation,Functional,Functional
+product shall record transportation status equipment reserve,Functional,Functional
+product shall display map company building show conference room location,Functional,Functional
+product shall record update meeting agenda,Functional,Functional
+product shall send meeting confirmation meeting organizer,Functional,Functional
+product shall display room equipment accord search parameter,Functional,Functional
+product shall display conference room accord search parameter,Functional,Functional
+product shall record different meeting type,Functional,Functional
+product shall record equipment reserve,Functional,Functional
+product shall notify building personnel equipment transport request,Functional,Functional
+product allow priviledged user view meet schedule multiple reporting view,Functional,Functional
+product shall able send meeting notification different kind end user specify method,Functional,Functional
+product shall customizable look feel,Functional,Look and Feel
+product shall intuitive user interface,Functional,Usability
+product display available status unreserved conference room,Functional,Functional
+recreation inventory quantity adjustment period previous 30 day shall 30min,Performance,Functional
+system shall allow minimum 6 user work time,Performance,Functional
+system shall utilize currently own computer equipment,Operational,Functional
+system shall able automatically backup business datum restore demand,Operational,Functional
+system shall maintain consistent security change user password and/or permission affect part system,Security,Security
+system shall granularly control access right major subsystem possible assign access right subsystem independently,Security,Functional
+system shall meet applicable accounting standard final version system successfully pass independent audit perform certify auditor,Legal,Usability
+system shall require additional party license result royalty fee,Operational,Functional
+system shall allow generation inventory quantity adjustment document demand,Functional,Functional
+system shall allow demand generation inventory quantity adjustment document certain point time,Functional,Functional
+iqa subsystem shall account current inventory status adjust inventory substitutionary ingredient accordingly,Functional,Functional
+system shall allow enter store modify product formula,Functional,Functional
+product formula shall allow use semi product formula,Functional,Functional
+product formula ingredient shall allow define substitutionary ingredient,Functional,Functional
+product formula substitutionary ingredient shall enter automatically pfe subsystem,Functional,Functional
+formula substitutionary ingredient shall keep persist order,Functional,Functional
+product shall allow enter store modify product menu pos terminal,Functional,Functional
+pme subsystem shall allow building product menu base list product keep accounting system,Functional,Functional
+pme subsystem shall allow keep submenus menu product submenus manage persist order,Functional,Functional
+pme subsystem shall allow product exist submenu,Functional,Functional
+rms system shall windows xp look feel use gui future make use intuitive,Functional,Look and Feel
+system shall generate inventory quantity adjustment document base product daily sale datum product formula,Functional,Functional
+system shall generate inventory quantity adjustment document automatically daily product sale datum available,Functional,Functional
+administrator shall able activate pre pay card administration section 5 second,Performance,Performance
+customer shall able check status prepaid card enter pin number 5 second,Performance,Performance
+system shall let customer register website pay user 5 minute,Performance,Performance
+system shall let customer register website unlimited movie subscriber user 10 minute,Performance,Performance
+system shall let exist customer log website email address password 5 second,Performance,Performance
+system shall let customer cancel account process shall long 2 minute database mark account inactive user able log website,Performance,Performance
+system shall let administrator de activate customer account 1 minute customer long able access website,Performance,Performance
+system shall let administrator add remove movie website 5 minute enter movie information store database available website,Performance,Performance
+system shall let administrator add remove category website 5 minute,Performance,Performance
+system shall let izogn manager access sale usage statistic 2 minute,Performance,Performance
+system shall let administrator generate unique pre pay pin 2 minute generate excel file generate pin,Performance,Performance
+website shall attractive audience website shall appear fun color bright vibrant,Look and Feel,Look and Feel
+website african feel alienate non africans website use animation page describe service grab user attention encourage sign,Look and Feel,Look and Feel
+website design modern clean concise,Look and Feel,Maintainability
+product able 90 novice user internet,Usability,Operational
+user navigate maximum 4 page create account website,Usability,Performance
+user able access streaming movie 2 click log website,Usability,Usability
+anonymous survey 70 customer comfortable purchase streaming movie 2 week website,Usability,Usability
+anonymous survey 95 customer comfortable purchase pre pay card month system,Usability,Usability
+product shall retain customer buying preference information,Usability,Fault Tolerance
+product shall easy customer novice skill internet purchase watch streaming movie customer able purchase watch pre determined movie 3 minute,Usability,Usability
+product shall use symbol word naturally understandable user familiar website,Usability,Usability
+website use standard internet convention interact user,Usability,Usability
+interface user automated system shall maximum response time 5 second note exception,Performance,Performance
+purchase streaming movie pre pay card credit card processing time maximum response time 15 second,Performance,Performance
+stream movie buffering time long 10 second plus latency user connection,Performance,Performance
+stream movie buffering occur latency user connection,Performance,Performance
+credit card information secure server accessible authorize izogn administrator information encrypt database,Security,Security
+website shall available use 24 hour day 365 day year,Availability,Availability
+website shall achieve 99.5 time,Availability,Availability
+movie shall stream demand time day,Availability,Functional
+website shall continue operate streaming server go,Fault Tolerance,Fault Tolerance
+website shall continue operate payment gateway go,Fault Tolerance,Fault Tolerance
+streaming server support 50 simultaneous streaming connection,Scalability,Scalability
+streaming server support maximum 700 movie new server add support movie,Scalability,Scalability
+server support maximum 1 000 simultaneous user,Scalability,Scalability
+website shall capable support 100 000 customer,Scalability,Scalability
+product shall expect operate maximum maintenance budget minimum 2 year,Maintainability,Scalability
+aspect website shall access web browser internet,Operational,Operational
+hardware support current website support new system,Operational,Operational
+able interface following browser ie 5.x 6.0 netscape 6.x 7.x 8.x firefox 1.0,Operational,Operational
+website interface cybersource api process credit card transaction,Operational,Security
+website fully operational msn tv2,Operational,Performance
+movie shall encode stream windows media player 9.0,Operational,Functional
+movie shall encode 56k 256k stream,Operational,Operational
+promotional update website day update,Maintainability,Maintainability
+izogn administrator able update category listing website 2 minute,Performance,Performance
+izogn administrator able add new product website 2 minute,Performance,Functional
+system provide 24 hour 800 toll free number support customer,Availability,Availability
+website provide help section answer solution common problem,Usability,Usability
+velkat staff available phone support 7am-7pm m f provide technical support izogn administrator,Availability,Functional
+product shall able instal specified environment 1 work day,Operational,Operational
+register customer purchase streaming movie,Security,Usability
+customer stream movie purchase 2 day viewing period,Security,Functional
+authorize personnel access customer record database,Security,Security
+administrator activate pre pay card,Security,Performance
+authorize personnel access sale information,Security,Security
+website shall prevent datum corrupt incorrect datum enter,Security,Security
+website shall protect intentional abuse notify administrator occurrence,Security,Functional
+data integrity script run weekly basis verify integrity database,Security,Security
+website shall user aware information practice collection datum privacy policy accessible page website,Security,Security
+system shall notify customer change information policy,Security,Functional
+system shall reveal private information compliance organization information policy,Security,Security
+customer information store secure database accessible authorize personnel,Security,Security
+credit card information encrypt database,Security,Security
+streaming server anti virus software prevent infection malicious virus,Security,Security
+website cater tribe nigeria,Look and Feel,Scalability
+website shall offensive religious ethnic group,Look and Feel,Functional
+website appeal africans nigerians,Look and Feel,Look and Feel
+website use flash provide animation home page,Operational,Usability
+izognmovies shall meet licensing requirement set forth appropriate organization order stream african movie,Legal,Operational
+website comply w3c standard,Legal,Look and Feel
+php code comply pear standard,Legal,Look and Feel
+website allow customer search movie title actor director,Functional,Functional
+view movie detail website display movie description actor director enter administrator,Functional,Functional
+website shall request authorize credit card payment allow user stream movie,Functional,Functional
+shall able stream purchase movie windows media player 2 day aftere purchase date,Functional,Functional
+website shall allow customer browse movie category enter izogn administrator,Functional,Functional
+website shall allow customer view review select movie customer,Functional,Functional
+website shall allow customer add movie review select movie,Functional,Functional
+website shall allow izogn administrator approve review post customer,Functional,Functional
+system allow customer pay streaming movie pre pay card,Functional,Performance
+website shall allow customer purchase pre pay card $ 5 $ 10 $ 20 value credit card mail payment option,Functional,Functional
+system shall automatically update main page website friday 4 late movie add website,Functional,Functional
+system shall allow user update billing contact information account section website,Functional,Functional
+pre pay card shall distribute email print paper card,Functional,Performance
+movie stream customer purchase movie 2 day time period stream movie,Functional,Functional
+website able support free trial period parameter set izogn manager,Functional,Performance
+stream movie sale log database accessible administrator,Functional,Functional
+register customer information shall store maintain database customer cancel account,Functional,Security
+daily usage statistic log accessible administrator,Functional,Performance
+owner shall free access stream movie,Functional,Security
+total lead cycle time complete 5 minute 90 lead volume business hour 8am cst 8pm cst 3 minute 99 lead volume business hour,Performance,Availability
+lead evaluation complete time period long 25 second 97 lead process,Performance,Performance
+lead process long 25 second system record event duration,Performance,Performance
+process fit processing time condition set forth auto rep assignment process lead assign 3 minute total life cycle,Performance,Performance
+lead washing process operate establish physical web service structure,Operational,Functional
+washing process use non bind neutral datum format xml receive processing lead datum,Operational,Functional
+defect report available technical unit 24x7 basis,Availability,Functional
+washing parameter update schedule maintenance hour,Maintainability,Functional
+vendor verify invalid lead,Functional,Functional
+vendor submit credit validation record apply enterprise billing system,Functional,Functional
+lead score high range system supply lead datum score enterprise system,Functional,Functional
+lead washing functionality validate lead receive web service valid datum,Functional,Functional
+lead washing functionality insert lead capture web service,Functional,Functional
+lead score fall high average score process ara functionality,Functional,Functional
+lead score fall medium average set manual verification enrollment coordinator elead system,Functional,Functional
+lead score fall low average return supply vendor,Functional,Functional
+lead washing functionality compile contact academic scoring information total score,Functional,Functional
+lead washing functionality use parameter supply corporate school score lead,Functional,Functional
+lead washing functionality return lead datum supply vendor reason rejection,Functional,Functional
+lead washing functionality interface lead data parameter maintain,Functional,Functional
+lead washing functionality verify user authentication right parameter update,Functional,Functional
+lead washing functionality store potential lead duplicate return enterprise system,Functional,Functional
+prior submit lead enterprise system lead washing functionality assign lead admission rep,Functional,Functional
+lead washing functionality shall receive period list available rep enterprise system,Functional,Functional
+product shall simulate look ship sea,Look and Feel,Look and Feel
+product shall display grid circle view periscope,Look and Feel,Functional
+product shall display type ship grid image specific type ship,Look and Feel,Functional
+offensive player take shot product shall simulate sound ship sea,Look and Feel,Functional
+shot mark miss product shall simulate sound shot miss target,Look and Feel,Functional
+shot mark hit product shall simulate sound shot hit target,Look and Feel,Functional
+ship sink product shall simulate sound sink ship,Look and Feel,Look and Feel
+product shall available 24 hour day seven day week,Availability,Availability
+product shall able handle large number game simultaneously,Performance,Functional
+response time shall fast maintain flow game response time shall 2 second 95 response 4 remain response,Performance,Performance
+product shall protect identity player product shall provide player access information reveal identity player,Performance,Security
+product shall intuitive self explanatory user shall able successfully complete game training,Usability,Usability
+product shall available player understand english spanish french product shall allow user select language access product,Usability,Functional
+product shall provide player access information reveal identity player,Security,Performance
+product shall maintain list player,Functional,Functional
+product shall allow user identify player,Functional,Functional
+game initiate product shall player assign game unavailable selection list player,Functional,Functional
+product shall allow user remove list player time,Functional,Functional
+product shall inactive player unavailable selection list player,Functional,Functional
+product shall remove player inactive 24 hour list player,Functional,Functional
+product shall allow player initiate game select available player list player,Functional,Functional
+game initiate product shall display defensive grid player,Functional,Functional
+game initiate product shall display offensive grid player,Functional,Functional
+product shall prevent player view offensive defensive grid player,Functional,Functional
+game initiate product shall allow player position 5 ship respective defensive grid,Functional,Functional
+product shall allow player position ship horizontally grid,Functional,Functional
+product shall allow player position ship vertically grid,Functional,Functional
+product shall allow player position ship diagonally grid,Functional,Functional
+product shall prevent player overlap ship grid,Functional,Functional
+player position 5 ship defensive grid product shall define status player turn,Functional,Functional
+turn product shall identify player offensive status player defensive status,Functional,Functional
+product shall maintain status player turn offensive defensive,Functional,Functional
+start turn product shall notify player status,Functional,Functional
+turn product shall allow offensive player define shot,Functional,Functional
+shot product shall examine defensive grid defensive player determine shot hit miss,Functional,Functional
+shot product shall notify player shot hit miss,Functional,Functional
+shot product shall mark shot hit miss defensive grid defensive player,Functional,Functional
+shot product shall mark shot hit miss offensive grid offensive player,Functional,Functional
+hit result sink ship product shall notify player ship sink,Functional,Functional
+hit result sink ship product shall mark ship sink defensive grid defensive player,Functional,Functional
+hit result sink ship product shall indicate type ship sink defensive grid defensive player,Functional,Functional
+hit result sink ship product shall mark ship sink offensive grid offensive player,Functional,Functional
+shot mark hit product shall allow offensive player define shot,Functional,Functional
+shot mark miss product shall change status offensive player defensive,Functional,Functional
+shot mark miss product shall change status defensive player offensive,Functional,Functional
+product shall continue assign turn game end,Functional,Functional
+product shall end game hit offensive player result sink defensive player ship previously mark sunk,Functional,Functional
+product shall allow player end game time game,Functional,Functional
+game end product shall notify player game end,Functional,Functional
+notification game ending include reason game end i.e. player win game player end game,Functional,Functional
+game end product shall allow player identify available player list player,Functional,Functional
+game end product shall allow player remove list player,Functional,Functional
+system shall easy use caller supervisor caller supervisor able accomplish system task 2 minute,Usability,Usability
+system shall easy learn caller supervisor caller supervisor shall learn use system 10 minute,Usability,Usability
+system shall responsive depaul teleservices center supervisor use system view caller schedule system response time 2 second 90 time 5 second rest time,Performance,Performance
+56k connection system response time operation 6 second 90 time,Performance,Performance
+112k connection fast system response time operation 3 second 90 time,Performance,Performance
+system shall high availability day year system available use 12:00am 6:00pm day year,Availability,Availability
+system available use 7:00am 11:59pm day year,Availability,Availability
+product shall internet browser independent product run internet explorer netscape navigator,Maintainability,Operational
+product shall ensure supervisor advertise time slot product ensure supervisor allow access advertise time slot,Security,Security
+product shall ensure supervisor enter caller schedule product ensure supervisor allow access advertise time slot,Security,Security
+product shall ensure supervisor view schedule caller product ensure supervisor allow access advertise time slot,Security,Security
+interface shall simple look interface usability survey 90 beta tester report interface adequately simple,Look and Feel,Look and Feel
+interface shall appeal caller supervisor interface usability survey 80 beta tester report interface appeal,Look and Feel,Look and Feel
+product shall provide gui base monitoring services system administrators shall monitor message exchange predict determine problem provide internal external support,Look and Feel,Functional
+product shall comply city chicago application development guide framework application development framework provide structured graphical user interface,Look and Feel,Look and Feel
+product shall provide monitoring services product shall easy system administrators dba use week usage,Usability,Usability
+product shall provide error tracking services product shall help system administrators dba resolve transaction error 99 time,Usability,Usability
+product shall provide portals product shall help system administrators analyze transaction ad hoc reporting kpi key performance indicators,Usability,Usability
+product shall provide asynchronous messaging product shall provide asynchronous messaging enable parallel processing reduce overhead communication,Performance,Functional
+product shall provide multi threading load balancing product shall provide multi threading technology load balance overcome data load spike traffic,Performance,Functional
+product shall process message 2 second product shall maximum message processing time 2 second,Performance,Performance
+product shall poll system message second product shall poll system new message maximum 1 second,Performance,Performance
+product shall provide dynamic change support transparent resource addition product shall support transparent resource addition dynamic change support provide scalability avoid service interruption 1 day,Performance,Availability
+product shall available 99 time rationale avoid service interruption busy customer service response period product shall available 99.99 time regular business day,Availability,Availability
+product shall robust product shall fault avoidance base standard adoption,Fault Tolerance,Fault Tolerance
+product shall robust fault tolerance product shall fault tolerance recovery technique compensatory transaction route failure,Fault Tolerance,Fault Tolerance
+product shall able process transaction product shall process minimum 1 million transaction year,Scalability,Operational
+product shall platform independent product shall enable access type development environment platform,Operational,Maintainability
+product shall interface csr datastream product shall exchange message csr eam real time basis direct interface system,Operational,Operational
+product shall continue operate upgrade change new resource addition product shall able continue operate interruption service new resource addition,Maintainability,Fault Tolerance
+product shall update regular basis product new major feature introduce month quarterly maintenance release month,Maintainability,Maintainability
+product shall operate platform product shall accommodate new technology change architecture,Maintainability,Operational
+product shall security product shall provide authentication authorization,Security,Functional
+product shall information security product shall enable privacy encryption ws security integrity checking,Security,Security
+product shall audit capability product shall store message minimum year audit transaction tracking purpose,Security,Functional
+system shall use ibm ccr branding standard interface ibm logo ccr logo,Look and Feel,Usability
+system shall displayable work computer ccr user system interface shall format display 800 600 pixel resolution,Look and Feel,Look and Feel
+system interface use ccr nomenclature system use nomenclature exist wcs system report,Look and Feel,Usability
+interface summarize datum fashion appeal ccr management report type high level summary show result dashboard interface,Look and Feel,Look and Feel
+system use point click interface 100 selection navigation functionality able activate select mouse keyboard,Usability,Usability
+interface shall easy use 90 user able successfully use system generate report use interface adhere ibm usability standard,Usability,Usability
+rreport easy generate eport generate button click export button click select report,Usability,Usability
+user shall able use system instruction short time use user understand remember 90 system usage navigation,Usability,Usability
+ccr user shall receive training wcs system deploy training session hold 100 ccr user system deployment base ccr user available,Usability,Usability
+wcs system shall use appropriate nomenclature terminology define corporate community grants organization interface report undergo usability test ccr user,Usability,Usability
+wcs system shall available time long ibm internal intranet w3 accessible wcs system available 95 time ibm internal intranet w3 available,Availability,Availability
+wcs system shall ability connect designate wcs database currently include system,Scalability,Functional
+wcs system shall ability include datum region outside united states access user outside united states approve ccr management,Scalability,Functional
+wcs system shall run windows environment wcs shall access user internet ibm computer run windows 2000 operating system,Operational,Operational
+brio portion wcs system able export file spreadsheet form microsoft excel lotus 1 2 3 format brio provide button user interface produce export report .xls .123 file format,Operational,Look and Feel
+wcs system run query wcs database specify day update available datum available ccr user query external database datum refresh week,Maintainability,Security
+change update addition wcs system shall update wcs developer wcs user guides change reflect wcs system documentation,Maintainability,Maintainability
+system shall access authorize corporate community grants ccr employee user authenticate ibm intranet user password,Security,Security
+wcs system shall allow automatic login user cookie contain wcs login information user store user computer,Security,Functional
+team owner need use username password order authenticate reach team owner page,Security,Usability
+commissioner authorize user league adjust league setting,Security,Security
+page shall contain navigation menu show index current page contain,Look and Feel,Look and Feel
+page shall contain similar format action item location navigation button different location,Look and Feel,Look and Feel
+message board shall contain 5 recently post message league page message contain 150 character message,Look and Feel,Look and Feel
+new user shall able navigate league team page 30 second reach start page,Usability,Usability
+user shall able reach add drop trade player page click team owner page,Usability,Usability
+user shall able view 25 nfl player statistic point page,Usability,Functional
+application shall ask user confirm drop player trade player perform action,Usability,Usability
+application shall able complete user transaction fourth second receive request network,Performance,Performance
+application shall downtime 10 minute year,Availability,Performance
+application shall run web application server,Operational,Operational
+primary database store cache datum active user,Operational,Operational
+secondary database store historical statistic datum,Operational,Operational
+application update shall occur 3am 6 cst wednesday morning middle nfl season,Maintainability,Maintainability
+new system version release shall release beginning nfl season,Maintainability,Maintainability
+rfs system available 24/7 especially budgeting period rfs system shall available 90 time year 98 budgeting period 2 time system available 1 hour time situation report,Availability,Availability
+98 user workstation shall meet minimum hardware requirement prior implementation minimum hard disk space 400 mb,Operational,Operational
+98 user workstation shall meet minimum software requirement prior implementation microsoft internet explorer 5.0 microsoft .net framework 1.1 microsoft internet explorer web control,Operational,Operational
+rfs system able easily interface bdw environment order load datum 7 datum file shall receive bdw load rfs system 3 hour day prior start budgeting process year datum october month end test file 7 shall load 5 time year bdw,Operational,Maintainability
+change revenue expense formulae apply rfs system year prior budgeting process start revenue expense formulae update week receipt 2 week allot testing budget calculation conduct jointly project development team pcg finance,Maintainability,Operational
+new branch complex district region revenue expense account add bdw reflect rfs system 100 entity mention available october month end load rfs system prior budget start process,Maintainability,Operational
+authorize user shall access rfs system user exist uas system rfs system assign role(s shall access rfs system use,Security,Security
+user access limit permission grant role(s level pcg hierarchy assign role user assign role access functionality rfs system dependent privilege permission assign role,Security,Security
+product comply intranet page standard requirement enet securities 95 product look feel approve architecture group prior implementation remain 5 correct approve month product release,Look and Feel,Look and Feel
+intranet page display appropriately resolution 800x600 high display page correct 95 resolution prior implementation remain 5 correct week notification incorrect display,Look and Feel,Look and Feel
+user able easily use system successfully complete budget stipulate time completion week training prior product implementation 98 user shall complete budget stipulate time,Usability,Usability
+product interface fast response time product interface exceed 2 second 90 time 10 time response time 10 seconds.not 10 second,Performance,Performance

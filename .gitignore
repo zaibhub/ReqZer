@@ -1,0 +1,6 @@
+models/distilbert_type/
+__pycache__/
+*.pyc
+*.zip
+.venv/
+venv/

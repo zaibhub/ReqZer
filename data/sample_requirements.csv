@@ -1,0 +1,61 @@
+ProjectID,RequirementText,class
+1,The system shall allow the customer to create an account.,F
+2,The system shall allow the customer to reset a password.,F
+3,The system shall allow the customer to export a monthly report.,F
+1,The system shall allow the customer to update the profile.,F
+2,The system shall allow the customer to search the product catalog.,F
+3,The system shall allow the customer to view the order history.,F
+1,The system shall allow the administrator to create an account.,F
+2,The system shall allow the administrator to reset a password.,F
+3,The system shall allow the administrator to export a monthly report.,F
+1,The system shall allow the administrator to update the profile.,F
+2,The system shall allow the administrator to search the product catalog.,F
+3,The system shall allow the administrator to view the order history.,F
+1,The system shall encrypt all user data to prevent unauthorized access.,SE
+2,The system shall encrypt all stored passwords to prevent unauthorized access.,SE
+3,The system shall encrypt all payment records to prevent unauthorized access.,SE
+1,The system shall encrypt all session tokens to prevent unauthorized access.,SE
+2,The system shall protect all user data to prevent unauthorized access.,SE
+3,The system shall protect all stored passwords to prevent unauthorized access.,SE
+1,The system shall protect all payment records to prevent unauthorized access.,SE
+2,The system shall protect all session tokens to prevent unauthorized access.,SE
+3,The system shall authenticate access to all user data to prevent unauthorized access.,SE
+1,The system shall authenticate access to all stored passwords to prevent unauthorized access.,SE
+2,The system shall authenticate access to all payment records to prevent unauthorized access.,SE
+3,The system shall authenticate access to all session tokens to prevent unauthorized access.,SE
+1,The system shall load each page within 2 seconds under normal load.,PE
+2,The system shall load each page within 3 seconds under normal load.,PE
+3,The system shall load each page within 5 seconds under normal load.,PE
+1,The system shall load each page within 10 seconds under normal load.,PE
+2,The system shall return search results within 2 seconds under normal load.,PE
+3,The system shall return search results within 3 seconds under normal load.,PE
+1,The system shall return search results within 5 seconds under normal load.,PE
+2,The system shall return search results within 10 seconds under normal load.,PE
+3,The system shall process a transaction within 2 seconds under normal load.,PE
+1,The system shall process a transaction within 3 seconds under normal load.,PE
+2,The system shall process a transaction within 5 seconds under normal load.,PE
+3,The system shall process a transaction within 10 seconds under normal load.,PE
+1,The interface shall be easy to learn so that a new user can complete a task within 10 minutes.,US
+2,The interface shall be easy to learn so that a new user can complete a task within 15 minutes.,US
+3,The interface shall be easy to learn so that a new user can find help within 10 minutes.,US
+1,The interface shall be easy to learn so that a new user can find help within 15 minutes.,US
+2,The interface shall be easy to learn so that a new user can submit a form within 10 minutes.,US
+3,The interface shall be easy to learn so that a new user can submit a form within 15 minutes.,US
+1,The interface shall be easy to learn so that a new clerk can complete a task within 10 minutes.,US
+2,The interface shall be easy to learn so that a new clerk can complete a task within 15 minutes.,US
+3,The interface shall be easy to learn so that a new clerk can find help within 10 minutes.,US
+1,The interface shall be easy to learn so that a new clerk can find help within 15 minutes.,US
+2,The interface shall be easy to learn so that a new clerk can submit a form within 10 minutes.,US
+3,The interface shall be easy to learn so that a new clerk can submit a form within 15 minutes.,US
+1,The product shall run on Windows and integrate with the existing database server.,O
+2,The product shall run on Windows and integrate with the existing payroll system.,O
+3,The product shall run on Windows and integrate with the existing email service.,O
+1,The product shall run on Windows and integrate with the existing LDAP directory.,O
+2,The product shall run on Linux and integrate with the existing database server.,O
+3,The product shall run on Linux and integrate with the existing payroll system.,O
+1,The product shall run on Linux and integrate with the existing email service.,O
+2,The product shall run on Linux and integrate with the existing LDAP directory.,O
+3,The product shall run on macOS and integrate with the existing database server.,O
+1,The product shall run on macOS and integrate with the existing payroll system.,O
+2,The product shall run on macOS and integrate with the existing email service.,O
+3,The product shall run on macOS and integrate with the existing LDAP directory.,O

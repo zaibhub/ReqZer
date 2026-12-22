@@ -1,0 +1,100 @@
+1 The product shall be robust with fault tolerance.The product shall have fault tolerance by using recovery technique compensatory transaction and routing around failures.
+2 The system will notify affected parties when changes occur affecting specific students including but not limited to changing a student’s status from full time to part time and moving a student to a different clinical section.
+3 All customer information will be stored on a secure database accessible only to authorized personnel.
+4 The system shall help the user avoid making mistakes while scheduling classes and clinicals for the nursing students.
+5 The response shall be fast enough to avoid interrupting the user’s flow of thought. 90% of tasks shall complete within 5 seconds. 98% of tasks shall complete within 8 seconds.
+6 The adjuster shall request a recycled parts audit of the collision estimate.
+7 The RFS system should be able to easily interface with the BDW environment in order to load the data. • 7 data files shall be received from the BDW and loaded into the RFS system within 3 hours one day prior to the start of budgeting process every year. The data will be as of October month-end. Test files (7) shall be loaded up to 5 times throughout the year from the BDW.
+8 Only adjusters can request recycled parts audit reports. No users without an adjuster role shall request recycled parts audits.
+9 The estimator shall search for available recycled parts using damaged vehicle parts information.
+10 The website shall be attractive to all audiences. The website shall appear to be fun and the colors should be bright and vibrant.
+11 The product shall record updated meeting agendas.
+12 Program Administrators and Nursing Staff Members shall be able to add new classes for the nursing department into the system.
+13 The product shall be capable of handling up to 1 000 concurrent requests. This number will increase to 2 000 by Release 2. The concurrency capacity must be able to handle peak scheduling times such as early morning and late afternoon hours.
+14 Users should only have to navigate through a maximum of 4 pages to create an account with the website.
+15 System shall automatically update the main page of the website every Friday and show the 4 latest movies that have been added to the website.
+16 All letter requests must be formatted according to guidelines specified by the Print Letter Utility system.
+17 The product shall allow an organizer to invite other employees to meetings.
+18 The Disputes application shall interface with the Letters application. This will allow the Disputes application to request letters as part of the dispute initiation and dispute follow up process. All letter requests must be sent to the Print Letter Utility application.
+19 The website should use Flash to provide animation on the home page.
+20 The product must be developed with the J2SE/J2EE programming language libraries
+21 The product is expected to run on Windows CE and Palm operating systems.
+22 The product shall provide Asynchronous Messaging.The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications
+23 Website shall allow customers to add their own movie review for a selected movie.
+24 The system shall return a list of repair facilities within the radius if the preferred repair facility cannot be determined.
+25 The product’s Look and Feel shall be able to incorporate aspects of the customer’s organization such as logo branding and identity
+26 A cohort shall be associated to one Program of Study offered by the department.
+27 Velkat staff will be available for phone support between 7am-7pm M-F to provide technical support to the Izogn administrators.
+28 The product shall allow a player to initiate a game by selecting another available player from the list of players.
+29 Only authorized personnel can access customer records in the database.
+30 The product shall store new conference rooms.
+31 viewing a movie details the website will display the movies description actor and director entered in by the administrator.
+32 The Disputes application shall support 350 concurrent users without any degradation of performance in the application.
+33 The product shall be available to players who understand English Spanish and French. The product shall allow the user to select the language upon accessing the product.
+34 When the hit results in sinking a ship the product shall mark the ship as sunk on the defensive grid of the defensive player.
+35 If the shot was marked as a hit the product shall allow the offensive player to define a shot.
+36 The website design should be modern clean and concise.
+37 The product shall have the ability to send meeting reminders to employees.
+38 The Disputes application shall be available 24x7x365 with the exception of the following scheduled maintenance windows. Monday – Saturday 3:00am to 4:00am EST Sunday 1:00amd to 5:00am EST
+39 The product must comply with Sarbanes-Oxley.
+40 The product shall create an exception log of problems encountered within the product for transmission to our company for analysis and resolution.
+41 For each turn the product shall allow the offensive player to define a shot.
+42 The System shall generate Inventory Quantity Adjustment document based on product daily sales data and product formulas.
+43 Users should be able to access their streaming movies in under 2 clicks after logging into the website.
+44 The intranet pages should display appropriately in all resolutions from 800x600 and higher. The display of all the pages will be correct in 95% of the resolutions prior to implementation. The remaining 5% will be corrected within a week of notification of the incorrect display.
+45 Promotional updates to the website should take a day to update.
+46 The System shall granularly control access rights to all major subsystems. It should be possible to assign access rights to all subsystems independently.
+47 The System shall generate Inventory Quantity Adjustment document automatically when daily Product Sales data is available.
+48 The system shall be able to display a printable summary for individual clinical labs which will include (but not be limited to) class name class number lab section listing of students enrolled instructor day(s) time and location.
+49 The website should have an African feel but should not alienate non-Africans. The website should use animation on pages which are describing the services to grab the users attention and encourage them to sign up.
+50 The product interface should be fast. The response time of the product interface should not exceed 2 seconds 90% of the time. For 10% of the time the response time should not be more than 10 seconds.not be more than 10 seconds.
+51 The product shall be robust.The product shall have fault avoidance based on standards adoption.
+52 The product shall be intuitive and self-explanatory. Nine out ten users shall be able to successfully complete a game with no training.
+53 Once a game is initiated the product shall display an offensive grid to each player.
+54 The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.
+55 The user shall search for the preferred repair facility using vehicle vehicle location and radius in miles
+56 The system shall be able to display a printable summary of the system log.
+57 The product must support Internet Explorer 5.5 and above.
+58 The ratings shall include categories for attempted use of recycled parts and actual use of recycled parts
+59 Program Administrators and Nursing Staff Members shall be able to add clinical classes or sections to a sequence of classes
+60 The system shall protect private information in accordance with the organization’s information policy.
+61 Program Administrators/Nursing Staff Members shall have the ability to modify information relating to cohorts including cohort identifier program of study preferred sequence of classes and quarters that a cohort will be taking specific classes.
+62 Defect reports will be available to technical units on a 24x7 basis.
+63 Each page shall contain a navigation menu which shows the index into which the current page is contained.
+64 The user shall select to save the preferred repair facility ratings.
+65 Website shall request and authorize credit card payment before allowing a user to stream a movie.
+66 The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.
+67 The recycled parts search results provided to the estimator shall be retrieved by the system.
+68 The system shall be built such that it is as secure as possible from malicious interference.
+69 The product shall record all the equipment that has been reserved.
+70 The product shall be easy to learn by Adjusters and Collision Estimators. The product shall be learned with two days onsite training
+71 The product shall have security.The product shall provide authentication and authorization.
+72 The product shall be platform independent.The product shall enable access to any type of development environment and platform.
+73 The Disputes System will facilitate direct data entry of a dispute case via a user interface that supports real time responses to the users.
+74 Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Nursing Student including student ID student name phone number e-mail status (full time or part time) and program of study.
+75 Only the System Administrator shall be able to reset a revoked user logon account
+76 The product shall prevent the input of malicious data. The product and/or adjacent hardware/software systems’ data shall remain 100% uncorrupted each time malicious data is input into the product.
+77 The user shall enter new ratings based on the audit report
+78 Program Administrators and Nursing Staff Members shall be able to add a new cohort to the system identified by start month and year.
+79 The data displayed in both the nodes within the graph and the rows in the table are MSEL Summary data
+80 The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.
+81 The system shall display clear property images in the search results
+82 The product shall make inactive players unavailable for selection from the list of players.
+83 The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.
+84 The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use.
+85 The audit report shall include the total number of recycled parts used in the estimate.
+86 Website shall allow customers to view reviews of selected movies by other customers.
+87 Every registered user will have access to the product’s support site via the Internet. 70% of registered users shall find a solution to their problem within 5 minutes of using the support site.
+88 The product shall be available during normal business hours. As long as the user has access to the client PC the system will be available 99% of the time during the first six months of operation.
+89 Izogn Administrator must be able to add new products to the website within 2 minutes.
+90 Users shall be able to view at least 25 NFL player statistics and points on each page.
+91 The product shall poll the system for messages every second.The product shall poll the system for new messages at a maximum of every 1 second.
+92 The Disputes System must prevent external users from requesting original receipts. Requests for original receipts are restricted to internal users.
+93 The product shall be able to display calendar dates and times according to the user’s locale. 90% of survey respondents from each target market country will find that the date and time formatting of the product is correct.
+94 90% of untrained realtors shall be able to install the product on their device without printed instructions
+95 The system shall color code events according to their variance from current time.
+96 The WCS system shall be available at all times as long as IBM’s internal intranet W3 is accessible. The WCS system will be available 95% of the time IBM’s internal intranet W3 is available.
+97 The product shall be capable of handling the existing 1000 users. This number is expected to grow 5 times within the next year.
+98 The Disputes System shall prevent the creation of duplicate dispute requests 100% of the time.
+99 A Program of Study shall consist of a program name and listing of required classes (both clinical and non-clinical) that must be completed.
+100 The users should be able to easily use the system to successfully complete their budgets within the stipulated time for completion. With a week of training prior to product implementation 98% of the users shall complete their budgets within the stipulated time.

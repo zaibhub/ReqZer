@@ -1,0 +1,12 @@
+,LogReg,LinearSVM,NaiveBayes,ComplementNB
+Availability,0.7805,0.7619,0.625,0.8372
+Fault Tolerance,0.4706,0.4706,0.3333,0.5556
+Functional,0.8826,0.9019,0.8165,0.8906
+Legal,0.6957,0.7273,0.4706,0.6667
+Look and Feel,0.6753,0.6933,0.6471,0.6849
+Maintainability,0.4615,0.4667,0.1053,0.4444
+Operational,0.7244,0.7302,0.7419,0.7742
+Performance,0.8081,0.8077,0.7872,0.7692
+Scalability,0.7692,0.7179,0.5806,0.7
+Security,0.7786,0.8125,0.6486,0.7939
+Usability,0.7015,0.7287,0.7442,0.7176

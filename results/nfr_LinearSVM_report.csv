@@ -1,0 +1,14 @@
+,precision,recall,f1-score,support
+Availability,0.85,0.8095,0.8293,21.0
+Fault Tolerance,0.5714,0.4,0.4706,10.0
+Legal,0.9167,0.8462,0.88,13.0
+Look and Feel,0.8158,0.8158,0.8158,38.0
+Maintainability,0.5625,0.5294,0.5455,17.0
+Operational,0.7344,0.7581,0.746,62.0
+Performance,0.8367,0.7736,0.8039,53.0
+Scalability,0.7368,0.6667,0.7,21.0
+Security,0.8209,0.8333,0.8271,66.0
+Usability,0.7368,0.8358,0.7832,67.0
+accuracy,0.7745,0.7745,0.7745,0.7745
+macro avg,0.7582,0.7268,0.7401,368.0
+weighted avg,0.7743,0.7745,0.773,368.0

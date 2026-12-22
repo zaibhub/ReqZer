@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+Functional,0.9136,0.8775,0.8952,253.0
+Non-functional,0.9182,0.9431,0.9305,369.0
+accuracy,0.9164,0.9164,0.9164,0.9164
+macro avg,0.9159,0.9103,0.9128,622.0
+weighted avg,0.9163,0.9164,0.9161,622.0

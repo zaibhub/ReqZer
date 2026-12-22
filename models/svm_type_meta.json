@@ -1,0 +1,19 @@
+{
+ "task": "type",
+ "model": "TF-IDF (1-2 grams) + LinearSVC, class_weight=balanced",
+ "classes": [
+  "Availability",
+  "Fault Tolerance",
+  "Functional",
+  "Legal",
+  "Look and Feel",
+  "Maintainability",
+  "Operational",
+  "Performance",
+  "Scalability",
+  "Security",
+  "Usability"
+ ],
+ "n_train": 621,
+ "min_count": 10
+}

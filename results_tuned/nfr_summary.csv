@@ -1,0 +1,5 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,fold_macro_f1_mean,fold_macro_f1_std
+LogReg,0.7391,0.7069,0.6908,0.6975,0.7373,0.69,0.1045
+LinearSVM,0.7717,0.747,0.7178,0.73,0.7694,0.7216,0.0939
+NaiveBayes,0.7065,0.7733,0.56,0.5933,0.6838,0.5541,0.0955
+ComplementNB,0.7853,0.7557,0.7227,0.7358,0.783,0.7228,0.0675

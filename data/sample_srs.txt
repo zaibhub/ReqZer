@@ -1,0 +1,11 @@
+3. Specific Requirements
+REQ-01: The system shall allow the customer to create an account using an email address.
+REQ-02: The system shall allow the administrator to export a monthly sales report.
+REQ-03: The interface shall be fast and user-friendly, etc.
+REQ-04: All user passwords shall be encrypted before they are stored.
+REQ-05: The system shall return search results within 3 seconds under normal load.
+REQ-06: The system should support several payment methods as appropriate.
+REQ-07: The product shall run on Windows and Linux and integrate with the existing database server.
+REQ-08: A new user shall be able to complete a purchase within 10 minutes without training.
+REQ-09: The system shall be available at all times.
+REQ-10: Orders can be cancelled by the customer.

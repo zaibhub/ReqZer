@@ -1,0 +1,59 @@
+Online Library Management System - Software Requirements Specification
+
+1. Functional Requirements
+
+REQ-01: The system shall allow a member to create an account using an email address and a password.
+REQ-02: The system shall allow a member to search the catalogue by title, author, or ISBN.
+REQ-03: The system shall allow a librarian to add new books to the catalogue.
+REQ-04: The system shall allow a librarian to remove damaged books from the catalogue.
+REQ-05: The system shall allow a member to reserve a book that is currently on loan.
+REQ-06: The system shall send an email notification to the member when a reserved book becomes available.
+REQ-07: The system shall allow a member to renew a borrowed book up to two times.
+REQ-08: The system shall calculate late fees automatically when a book is returned after its due date.
+REQ-09: The system shall allow the administrator to generate a monthly report of all loans.
+REQ-10: A member shall be able to view the history of books they have borrowed.
+REQ-11: The system shall allow librarians to export the member list to a CSV file.
+REQ-12: Overdue notices shall be sent to members seven days after the due date.
+
+2. Performance Requirements
+
+REQ-13: The system shall return search results within 2 seconds for catalogues of up to 100,000 books.
+REQ-14: The system shall support at least 500 concurrent users without degradation in response time.
+REQ-15: The system should be fast and responsive.
+REQ-16: Report generation shall complete in under 30 seconds for a month of data.
+REQ-17: The system shall load the home page in less than 3 seconds on a standard broadband connection.
+
+3. Security Requirements
+
+REQ-18: All user passwords shall be encrypted before they are stored in the database.
+REQ-19: The system shall lock an account after five consecutive failed login attempts.
+REQ-20: Only librarians and administrators shall be able to modify catalogue records.
+REQ-21: All communication between the browser and the server shall use HTTPS.
+REQ-22: The system shall be as secure as possible.
+REQ-23: Member personal data shall not be shared with third parties without the member's consent.
+REQ-24: The system shall log every change made to a member's account.
+
+4. Usability Requirements
+
+REQ-25: The user interface shall be intuitive and user-friendly.
+REQ-26: A new member shall be able to complete a book reservation within 3 minutes without training.
+REQ-27: The system shall provide help text for every form field.
+REQ-28: The system shall be accessible to users with visual impairments in accordance with WCAG 2.1 level AA.
+REQ-29: The interface shall support both English and Urdu.
+
+5. Availability and Reliability
+
+REQ-30: The system shall be available 99.5% of the time, excluding scheduled maintenance.
+REQ-31: The system shall be available at all times.
+REQ-32: Scheduled maintenance shall be performed between 2:00 AM and 4:00 AM local time.
+REQ-33: The system shall automatically back up the database every 24 hours.
+REQ-34: If the database server fails, the system shall switch to the standby server within 60 seconds.
+
+6. Operational, Portability and Maintainability
+
+REQ-35: The system shall run on Windows Server and Linux.
+REQ-36: The product shall work with most modern web browsers, etc.
+REQ-37: The system shall integrate with the existing university student database.
+REQ-38: The code shall be modular so that new features can be added easily.
+REQ-39: The system shall be scalable to support several thousand additional members in the future.
+REQ-40: The system shall comply with the university's data retention policy.
