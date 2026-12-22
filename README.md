@@ -2,8 +2,6 @@
 
 # AI-Powered Software Requirements Analyzer
 
-**Live demo:** https://reqzer.streamlit.app/
-
 NLP semester project (COMSATS University Islamabad). Given a software requirements specification (SRS), the tool classifies each requirement (Functional or an NFR subtype), flags ambiguity, and extracts the actor and action.
 
 ## Features
